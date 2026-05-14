@@ -102,8 +102,6 @@ This list focuses on tools that work well when Laravel is used as the backend AP
 - [Algolia](https://www.algolia.com/doc/) - Hosted search platform for fast search experiences.
 - [Spatie Searchable](https://github.com/spatie/laravel-searchable) - Search across multiple Laravel models.
 
-Spatie Query Builder is especially important for API projects because it handles filtering, sorting, includes, and field selection through request query parameters. Scramble also documents support around Query Builder and describes it as useful for API work because it follows JSON:API-style query parameter conventions. :contentReference[oaicite:1]{index=1}
-
 ## Laravel API Documentation
 
 - [Scramble](https://scramble.dedoc.co/) - Generate OpenAPI documentation for Laravel APIs.
@@ -115,8 +113,6 @@ Spatie Query Builder is especially important for API projects because it handles
 - [Scalar](https://scalar.com/) - Modern API reference documentation and API client tools.
 - [Postman](https://www.postman.com/) - API testing, collections, and documentation.
 - [Insomnia](https://insomnia.rest/) - API client for testing REST, GraphQL, and gRPC APIs.
-
-Scramble is a strong Laravel API documentation option because it generates OpenAPI documentation and supports Spatie Laravel Data and Spatie Laravel Query Builder. :contentReference[oaicite:2]{index=2}
 
 ## Laravel File Uploads and Media
 
@@ -261,8 +257,6 @@ Scramble is a strong Laravel API documentation option because it generates OpenA
 - [Apollo Client](https://www.apollographql.com/docs/react/) - GraphQL client for React.
 - [Urql](https://urql.dev/) - Lightweight GraphQL client.
 
-TanStack Query is one of the most important packages for a Laravel API + Next.js frontend because it handles server-state concerns like caching, refetching, mutations, retries, and pagination. Recent React/Next.js ecosystem discussions continue to treat it as a core productivity package. :contentReference[oaicite:3]{index=3}
-
 ## Next.js Forms and Validation
 
 - [React Hook Form](https://react-hook-form.com/) - Performant form management for React.
@@ -296,8 +290,6 @@ TanStack Query is one of the most important packages for a Laravel API + Next.js
 - [React Day Picker](https://react-day-picker.js.org/) - Date picker component for React.
 - [React Datepicker](https://reactdatepicker.com/) - Date picker component for React.
 - [Vaul](https://vaul.emilkowal.ski/) - Drawer component often used in mobile date/time selection flows.
-
-date-fns is a common modern choice because it is modular, tree-shakeable, and has many date manipulation utilities. :contentReference[oaicite:4]{index=4}
 
 ## Next.js Tables and Data Grids
 
